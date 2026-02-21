@@ -1,0 +1,13 @@
+langchain 
+langgraph 
+langchain-community 
+langchain-core 
+langchain-google-genai 
+faiss-cpu 
+python-dotenv 
+numpy
+pandas
+typing_extensions
+langchain_huggingface
+langchain-text-splitters
+
